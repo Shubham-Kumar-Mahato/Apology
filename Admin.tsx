@@ -1,7 +1,7 @@
 import { useEffect,useMemo,useState } from 'react';
 import type { FormEvent } from 'react';
 import { Link } from 'react-router-dom';
-import { supabase,isSupabaseConfigured } from '../lib/supabase';
+import { supabase, isSupabaseConfigured } from './supabase';
 import { LogOut,Search,Download,Copy,ArrowLeft } from 'lucide-react';
 type Row={id:string;forgiveness:string;destination:string;foods:string[];other_food:string|null;timing:string;preferred_date:string|null;compensation:string;message:string|null;created_at:string};
 export default function Admin(){
