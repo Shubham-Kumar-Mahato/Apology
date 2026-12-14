@@ -2,9 +2,10 @@ import { useState } from 'react';
 import { Routes, Route, Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Heart, Sparkles, Mail, ArrowRight, ArrowLeft, Copy, Share2, LockKeyhole, PartyPopper } from 'lucide-react';
-import { supabase, isSupabaseConfigured, whatsappNumber } from './lib/supabase';
-import { Answers, emptyAnswers } from './types';
-import Admin from './pages/Admin';
+import { supabase, isSupabaseConfigured, whatsappNumber } from './supabase';
+import type { Answers } from './types';
+import { emptyAnswers } from './types';
+import Admin from './Admin';
 
 const foodOptions = ['Chaat & Golgappa','Pizza 🍕','Momos 🥟','Burger 🍔','Ice Cream 🍦','Chinese food 🍜','Something sweet 🍰','Anything! Surprise me! 🎁','Something else'];
 const timingOptions = ['As soon as possible! 💗','This weekend.','Next week.','Whenever we’re both free.','Let me decide later.'];
