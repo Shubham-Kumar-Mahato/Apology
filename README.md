@@ -53,3 +53,4 @@ Set `VITE_WHATSAPP_NUMBER` to your number in international digits-only format, f
 - The browser disables repeat clicks during submission. Each accepted database insert receives a server-generated UUID and timestamp.
 - Public form submissions are intentionally open to anyone holding the link. For a high-traffic/public campaign, add CAPTCHA and server-side rate limiting (e.g. Supabase Edge Function) to reduce spam.
 - A database insert is the source of truth. A WhatsApp share is a separate user-initiated fallback and is not represented as a database save.
+Vercel deployment fix - December 14
