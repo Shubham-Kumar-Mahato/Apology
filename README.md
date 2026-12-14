@@ -1,4 +1,4 @@
-# Operation: Please Forgive Me 🥺💗
+
 
 A responsive React + Vite apology experience with a six-step questionnaire, Supabase persistence, WhatsApp sharing, and a protected admin dashboard.
 
